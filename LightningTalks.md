@@ -1,7 +1,7 @@
 List of lightning talks and slides
 
 - [Hajime Suzuki](https://drive.google.com/file/d/0B8mM-SWGkJZHNnZIRFBkb0xQTlk/view?usp=sharing)
-- [Benedict Paten]()
+- [Benedict Paten](https://docs.google.com/presentation/d/1j-ZYxPvtX0LV25PXl6YxOT2CqRU7KrkynfnCVWQGsQY/edit?usp=sharing)
 - [Orion Buske](https://drive.google.com/file/d/0B7YZGwsGAChySklWaWlkR0RYSE0/view)
 - [Seth Carbon](https://drive.google.com/file/d/0B8mM-SWGkJZHOEtwNjZtZnhHS3M/view?usp=sharing)
 - [Alessandro Vullo](http://www.ebi.ac.uk/~avullo/epirr-biohackathon-2016/epirr_biohackathon_av.pdf)
