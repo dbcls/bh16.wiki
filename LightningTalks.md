@@ -14,6 +14,6 @@ List of lightning talks and slides
 - [Erick Antezana](https://drive.google.com/file/d/0B8mM-SWGkJZHem05RkNzU0VnWjg/view?usp=sharing)
 - [Alexander Garcia](https://drive.google.com/file/d/0B8mM-SWGkJZHUXU4eFVqdnBlblE/view?usp=sharing)
 - [Tazro Ohta](https://docs.google.com/presentation/d/1FcRuzqgeg6BfrSskovXhCkOXmWS4NOfR3rgxooEk-Us/edit?usp=sharing)
-- [Naohisa Goto]()
+- [Naohisa Goto](https://drive.google.com/file/d/0B8mM-SWGkJZHcFU5N3dzMExYOWM/view?usp=sharing)
 - [Atsuko Yamaguchi](https://drive.google.com/file/d/0B8mM-SWGkJZHWTRBWWhyS0xRWkU/view?usp=sharing)
 - [Jin-Dong Kim](https://drive.google.com/file/d/0B8mM-SWGkJZHRVNJblVzbkpvdkE/view?usp=sharing)
