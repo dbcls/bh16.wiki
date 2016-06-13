@@ -1,1 +1,32 @@
-Welcome to the bh16 wiki!
+Welcome to the [BioHackathon 2016](http://2016.biohackathon.org/) wiki!
+
+## Working groups
+
+BioHackathon 2016 action items (drafted in the Google Docs at [http://tinyurl.com/bh16wg](http://tinyurl.com/bh16wg))
+
+* [[RDF/LOD]]
+* [[Ontology]]
+* [[Genomics]]
+* [[Omics]]
+* [[Software]]
+* [[Text and data mining]]
+
+## Symposium slides
+
+* [[LightningTalks]]
+
+### Wrap-up
+
+* TBA
+
+## Publication
+
+* TBA
+
+## Tweets
+
+The meeting hashtag is [#biohack16](https://twitter.com/search?q=%23biohack16)
+
+## Photos
+
+* TBA
