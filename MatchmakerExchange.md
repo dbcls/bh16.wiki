@@ -11,11 +11,11 @@ Please join #mme: https://biohack16.slack.com/messages/mme/
 * Support cancer genome medicine matching (Mizuki, Yoshinobu)
 
 ## Setting up MME servers
-### J-RARE patient registry (Soichi)
-* Patient data in JSON format
- * [Sample JSON file](https://github.com/ga4gh/mme-apis/blob/hotfix/v1.0b/testing/benchmark_patients.json)
-* Marphan Syndrome patient data 
-* MME reference server launch
+* J-RARE patient registry (Soichi)
+ * Patient data in JSON format
+  * [Sample JSON file](https://github.com/ga4gh/mme-apis/blob/hotfix/v1.0b/testing/benchmark_patients.json)
+ * Marphan Syndrome patient data 
+ * MME reference server launch
 
 ## Privacy-protection
 * Prototype of privacy-protecting MME matching (Masanobu, Hiroki, Orion)
