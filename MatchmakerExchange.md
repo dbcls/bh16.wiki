@@ -1,6 +1,6 @@
 # Reference server improvements 
-* Need to support clinical diagnoses: parsing/normalizing/matching (Orion)
 * [Matchmaker Exchange Reference Server](https://github.com/MatchmakerExchange/reference-server/)
+* Need to support clinical diagnoses: parsing/normalizing/matching (Orion)
 
 # Extending MME API
 * Support cancer genome medicine matching (Mizuki, Yoshinobu)
