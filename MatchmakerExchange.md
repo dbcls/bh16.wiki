@@ -16,5 +16,4 @@ sample file: https://github.com/ga4gh/mme-apis/blob/hotfix/v1.0b/testing/benchma
 Please join #mme: https://biohack16.slack.com/messages/mme/
 
 # Links
-* [Exchanging case summaries to discover rare disease cohorts across organizations
- - Buske](https://docs.google.com/presentation/d/1rx8oFy1BKM5nYy6_K9f7za2AMZp-9ztHninc33zUg3Q/edit?usp=sharing)
+* [Exchanging case summaries to discover rare disease cohorts across organizations - Buske](https://docs.google.com/presentation/d/1rx8oFy1BKM5nYy6_K9f7za2AMZp-9ztHninc33zUg3Q/edit?usp=sharing)
