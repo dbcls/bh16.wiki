@@ -2,8 +2,6 @@
 * [Matchmaker Exchange Reference Server](https://github.com/MatchmakerExchange/reference-server/)
 * [Documentation for the MatchmakerExchange APIs](https://github.com/ga4gh/mme-apis)
 
-* Members: Orion, Mizuki, Yoshinobu, Soichi, Masanobu, Hiroki
-* Interested: Fujiwara, Shin, Soichi, Sadahiro, Hiroshi, Nuria
 Please join #mme: https://biohack16.slack.com/messages/mme/
 
 ## Reference server improvements 
