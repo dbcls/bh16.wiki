@@ -13,9 +13,7 @@ Please join #mme: https://biohack16.slack.com/messages/mme/
 ## Setting up MME servers
 ### J-RARE patient registry (Soichi)
 * Patient data in JSON format
-
-[Sample JSON file](https://github.com/ga4gh/mme-apis/blob/hotfix/v1.0b/testing/benchmark_patients.json)
-
+** [Sample JSON file](https://github.com/ga4gh/mme-apis/blob/hotfix/v1.0b/testing/benchmark_patients.json)
 * Marphan Syndrome patient data 
 * MME reference server launch
 
