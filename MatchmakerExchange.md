@@ -10,10 +10,10 @@
 ### Preparation of patient data in JSON format
 sample file: https://github.com/ga4gh/mme-apis/blob/hotfix/v1.0b/testing/benchmark_patients.json
 
-
-
 # Privacy-protection
 * Prototype of privacy-protecting MME matching (Masanobu, Hiroki, Orion)
 
 Please join #mme: https://biohack16.slack.com/messages/mme/
 
+# Links
+* https://docs.google.com/presentation/d/1rx8oFy1BKM5nYy6_K9f7za2AMZp-9ztHninc33zUg3Q/edit#slide=id.p36
