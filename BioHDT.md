@@ -21,10 +21,13 @@
 ## Participants
 
 * [Arto Bendiken](https://github.com/bendiken) (`@arto` on Slack)
+  * Working on fixing issues in the HDT C++ implementation.
+  * Working on Elixir implementation.
 * Alexander Garcia (`@alexgarciac` on Slack)
 * Evan Bolton (`@bolton` on Slack)
 * Michel Dumontier (`@michel` on Slack)
 * Raoul Bonnal (`@helios` on Slack)
+  * Working on Elixir implementation.
 * Simon Jupp (`@simonjupp` on Slack)
 * Toshiaki Katayama
 * Atsuko Yamaguchi (`@atsuko` on Slack)
@@ -32,4 +35,6 @@
 * Nobu Aoki (`@aokinobu` on Slack)
 * Akira Kinjo (`@akinjo` on Slack)
 * Motoshige Takagi (`@moto` on Slack)
+  * Working on fixing issues in the HDT Java implementation.
 * Gang Fu (remotely)
+  * Working on fixing issues in the HDT C++ implementation.
