@@ -1,6 +1,4 @@
-## Euglena genome and transcriptome annotation
-
-### Objective
+## Objective
 
 Collects descriptions about enzymatic activities in Euglena from old research papers and then maps each description to the corresponding enzyme that coded in the Euglena genome. 
 
