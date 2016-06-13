@@ -8,6 +8,8 @@
   * Create new implementation in Elixir (Raoul, Arto): https://bitbucket.org/biohack16/hdt-ex
 * Remove blockers for Bio2RDF, EBI RDF, and PubChemRDF dataset conversions into HDT
 * Fix open usability and miscellaneous issues in HDT implementations:
+  * HDT Java: [Add support for named graphs](https://github.com/rdfhdt/hdt-java/issues/3)
+  * HDT Java: [Add support for more RDF formats in Fuseki ](https://github.com/rdfhdt/hdt-java/issues/4)
 
 ## Mailing List
 
