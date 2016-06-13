@@ -7,6 +7,7 @@
   * Fix issues with Java implementation (Motoshige): https://github.com/rdfhdt/hdt-java
   * Create new implementation in Elixir (Raoul, Arto): https://bitbucket.org/biohack16/hdt-ex
 * Remove blockers for Bio2RDF, EBI RDF, and PubChemRDF dataset conversions into HDT
+* Fix open usability and miscellaneous issues in HDT implementations:
 
 ## Mailing List
 
@@ -22,12 +23,12 @@
 
 * [Arto Bendiken](https://github.com/bendiken) (`@arto` on Slack)
   * Working on fixing issues in the HDT C++ implementation.
-  * Working on Elixir implementation.
+  * Working on the Elixir implementation.
 * Alexander Garcia (`@alexgarciac` on Slack)
 * Evan Bolton (`@bolton` on Slack)
 * Michel Dumontier (`@michel` on Slack)
 * Raoul Bonnal (`@helios` on Slack)
-  * Working on Elixir implementation.
+  * Working on the HDT Elixir implementation.
 * Simon Jupp (`@simonjupp` on Slack)
 * Toshiaki Katayama
 * Atsuko Yamaguchi (`@atsuko` on Slack)
