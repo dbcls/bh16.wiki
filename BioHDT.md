@@ -2,15 +2,16 @@
 
 ## Objectives
 
-* Improve the quality and performance of tooling for creating HDT files
-* Remove blockers for Bio2RDF, EBI RDF, and PubChemRDF dataset conversions into HDT
+* Improve the quality, usability, and performance of tooling for creating HDT files.
+* Remove blockers for Bio2RDF, EBI RDF, PubChemRDF, etc. dataset conversions into HDT.
 
 ## Tasks
 
-If you want to work on a task, please add your name next to it here to avoid duplication of effort:
+*If you want to work on a task, please add your name next to it here to avoid duplication of effort:*
 
 * Create new implementation in Elixir (Raoul, Arto): https://bitbucket.org/biohack16/hdt-ex
-* Fix issues with C++ implementation (Arto, Gang): https://github.com/rdfhdt/hdt-cpp
+* Improve performance of C++ implementation (Arto): https://github.com/rdfhdt/hdt-cpp
+* Fix blockers with C++ implementation (Arto, Gang): https://github.com/rdfhdt/hdt-cpp
 * Fix issues with Java implementation: https://github.com/rdfhdt/hdt-java
   * [#3: Add support for named graphs](https://github.com/rdfhdt/hdt-java/issues/3)
   * [#4: Add support for more RDF formats in Fuseki ](https://github.com/rdfhdt/hdt-java/issues/4) (Motoshige)
