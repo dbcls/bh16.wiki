@@ -11,6 +11,8 @@
 
 * Create new implementation in Elixir (Raoul, Arto): https://bitbucket.org/biohack16/hdt-ex
 * Improve performance of C++ implementation (Arto): https://github.com/rdfhdt/hdt-cpp
+  * https://groups.google.com/d/msg/biohdt/pK8dlTjvBkk/eGJ9SgOICAAJ
+  * https://groups.google.com/d/msg/biohdt/Vx1X8Y_CBhw/eGMc6erWCAAJ
 * Fix blockers with C++ implementation (Arto, Gang): https://github.com/rdfhdt/hdt-cpp
 * Fix issues with Java implementation: https://github.com/rdfhdt/hdt-java
   * [#3: Add support for named graphs](https://github.com/rdfhdt/hdt-java/issues/3)
