@@ -28,3 +28,8 @@
 
 More information can be found in the BioHDT mailing list at:
 https://groups.google.com/d/msg/biohdt/DzFkSfj-0CY/1Rx7pZ2VKwAJ
+
+## References
+
+* http://www.rdfhdt.org/
+* https://github.com/rdfhdt
