@@ -1,5 +1,6 @@
 * [Matchmaker Exchange](https://github.com/MatchmakerExchange)
 * [Matchmaker Exchange Reference Server](https://github.com/MatchmakerExchange/reference-server/)
+* [Documentation for the MatchmakerExchange APIs](https://github.com/ga4gh/mme-apis)
 
 # Reference server improvements 
 * Need to support clinical diagnoses: parsing/normalizing/matching (Orion)
