@@ -6,7 +6,6 @@
 * Interested: Fujiwara, Shin, Soichi, Sadahiro, Hiroshi, Nuria
 Please join #mme: https://biohack16.slack.com/messages/mme/
 
-
 ## Reference server improvements 
 * Need to support clinical diagnoses: parsing/normalizing/matching (Orion)
 
