@@ -6,7 +6,10 @@
 * Support cancer genome medicine matching (Mizuki, Yoshinobu)
 
 # Setting up MME servers:
-* J-RARE patient registry (Soichi)
+## J-RARE patient registry (Soichi)
+### Preparation of patient data in JSON format
+
+
 
 # Privacy-protection
 * Prototype of privacy-protecting MME matching (Masanobu, Hiroki, Orion)
