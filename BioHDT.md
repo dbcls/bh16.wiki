@@ -1,21 +1,5 @@
 `#biohdt` on Slack.
 
-## Participants
-
-* Arto Bendiken
-* Alexander Garcia
-* Evan Bolton
-* Michel Dumontier
-* Raoul Bonnal
-* Simon Jupp
-* Toshiaki Katayama
-* Atsuko Yamaguchi
-* Issaku Yamada
-* Nobu Aoki
-* Akira Kinjo
-* Motoshige Takagi
-* Gang Fu (remotely)
-
 ## Objectives
 
 * Improve the quality and performance of tooling for creating HDT files
@@ -26,10 +10,26 @@
 
 ## Mailing List
 
-More information can be found in the BioHDT mailing list at:
-https://groups.google.com/d/msg/biohdt/DzFkSfj-0CY/1Rx7pZ2VKwAJ
+* https://groups.google.com/forum/#!forum/biohdt
+* https://groups.google.com/d/msg/biohdt/DzFkSfj-0CY/1Rx7pZ2VKwAJ
 
 ## References
 
 * http://www.rdfhdt.org/
 * https://github.com/rdfhdt
+
+## Participants
+
+* [Arto Bendiken](https://github.com/bendiken) (`@arto` on Slack)
+* Alexander Garcia (`@alexgarciac` on Slack)
+* Evan Bolton (`@bolton` on Slack)
+* Michel Dumontier (`@michel` on Slack)
+* Raoul Bonnal (`@helios` on Slack)
+* Simon Jupp (`@simonjupp` on Slack)
+* Toshiaki Katayama
+* Atsuko Yamaguchi (`@atsuko` on Slack)
+* Issaku Yamada (`@issaku` on Slack)
+* Nobu Aoki (`@aokinobu` on Slack)
+* Akira Kinjo (`@akinjo` on Slack)
+* Motoshige Takagi (`@moto` on Slack)
+* Gang Fu (remotely)
