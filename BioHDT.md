@@ -18,6 +18,7 @@
   * Fix open issues:
     * [#3: Add support for named graphs](https://github.com/rdfhdt/hdt-java/issues/3)
     * [#4: Add support for more RDF formats in Fuseki ](https://github.com/rdfhdt/hdt-java/issues/4) (Motoshige)
+    * Build error with Jena 3 due to use of removed RiotReader class (Motoshige)
 * [HDT for Elixir](https://bitbucket.org/biohack16/hdt-ex)
   * Break ground (Raoul, Arto)
 
