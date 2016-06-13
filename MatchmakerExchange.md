@@ -2,6 +2,8 @@
 * [Matchmaker Exchange Reference Server](https://github.com/MatchmakerExchange/reference-server/)
 * [Documentation for the MatchmakerExchange APIs](https://github.com/ga4gh/mme-apis)
 
+Please join #mme: https://biohack16.slack.com/messages/mme/
+
 # Reference server improvements 
 * Need to support clinical diagnoses: parsing/normalizing/matching (Orion)
 
@@ -10,13 +12,13 @@
 
 # Setting up MME servers
 ## J-RARE patient registry (Soichi)
-### Preparation of patient data in JSON format
-Sample file: https://github.com/ga4gh/mme-apis/blob/hotfix/v1.0b/testing/benchmark_patients.json
+### Patient data in JSON format
+[Sample JSON file](https://github.com/ga4gh/mme-apis/blob/hotfix/v1.0b/testing/benchmark_patients.json)
+### Marphan Syndrome patient data 
+### MME reference server launch
 
 # Privacy-protection
 * Prototype of privacy-protecting MME matching (Masanobu, Hiroki, Orion)
-
-Please join #mme: https://biohack16.slack.com/messages/mme/
 
 # Links
 * [Exchanging case summaries to discover rare disease cohorts across organizations - Buske](https://docs.google.com/presentation/d/1rx8oFy1BKM5nYy6_K9f7za2AMZp-9ztHninc33zUg3Q/edit?usp=sharing)
