@@ -8,6 +8,7 @@
 # Setting up MME servers:
 ## J-RARE patient registry (Soichi)
 ### Preparation of patient data in JSON format
+sample file: https://github.com/ga4gh/mme-apis/blob/hotfix/v1.0b/testing/benchmark_patients.json
 
 
 
