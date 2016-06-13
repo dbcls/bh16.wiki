@@ -9,15 +9,17 @@
 
 *If you want to work on a task, please add your name next to it here to avoid duplication of effort:*
 
-* Create new implementation in Elixir (Raoul, Arto): https://bitbucket.org/biohack16/hdt-ex
-* Improve performance of C++ implementation (Arto): https://github.com/rdfhdt/hdt-cpp
-  * https://groups.google.com/d/msg/biohdt/pK8dlTjvBkk/eGJ9SgOICAAJ
-  * https://groups.google.com/d/msg/biohdt/Vx1X8Y_CBhw/eGMc6erWCAAJ
-* Fix blockers with C++ implementation (Arto, Gang): https://github.com/rdfhdt/hdt-cpp
-* Fix issues with Java implementation: https://github.com/rdfhdt/hdt-java
-  * [#3: Add support for named graphs](https://github.com/rdfhdt/hdt-java/issues/3)
-  * [#4: Add support for more RDF formats in Fuseki ](https://github.com/rdfhdt/hdt-java/issues/4) (Motoshige)
-* Fix open usability and miscellaneous issues in HDT implementations
+* [HDT for C++](https://github.com/rdfhdt/hdt-cpp)
+  * Fix blocking issues (Arto, Gang)
+  * Improve performance and scalability (Arto):
+    * https://groups.google.com/d/msg/biohdt/pK8dlTjvBkk/eGJ9SgOICAAJ
+    * https://groups.google.com/d/msg/biohdt/Vx1X8Y_CBhw/eGMc6erWCAAJ
+* [HDT for Java](https://github.com/rdfhdt/hdt-java)
+  * Fix open issues:
+    * [#3: Add support for named graphs](https://github.com/rdfhdt/hdt-java/issues/3)
+    * [#4: Add support for more RDF formats in Fuseki ](https://github.com/rdfhdt/hdt-java/issues/4) (Motoshige)
+* [HDT for Elixir](https://bitbucket.org/biohack16/hdt-ex)
+  * Break ground (Raoul, Arto)
 
 ## Mailing List
 
