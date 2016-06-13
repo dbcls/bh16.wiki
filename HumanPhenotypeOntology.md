@@ -1,4 +1,4 @@
-Please join #hpo: https://biohack16.slack.com/messages/mme/
+Please join #hpo: https://biohack16.slack.com/messages/hpo/
 
 ## Development of HPO-Japanese
 * Current status of development (Soichi)
