@@ -10,7 +10,7 @@
 * Create a prototype database of electron microscopy image data obtained using RIKEN MetaDatabase
 
 ## ontology design
-* The Ontology for Biomedical Investigations (OBI) and the Cellular Microscopy Phenotype Ontology (CMPO) can be used.
+* The Open Microscopy Environment (OME), the Ontology for Biomedical Investigations (OBI) and the Cellular Microscopy Phenotype Ontology (CMPO) can be used.
 
 ## References
 
