@@ -5,3 +5,7 @@ I have been developing the Growth Medium Ontology which is for describing mainly
 ### References
 
 [EPL:Experimental Protocol Language](https://gist.github.com/inutano/163c924aec6394782cb50e54c6721bf1)
+
+### Day 1 and 2
+
+[LB medium]()
