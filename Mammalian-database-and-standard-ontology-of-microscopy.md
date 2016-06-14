@@ -1,5 +1,5 @@
 ## Presentation slides
-* 14 Jun 2016: https://github.com/kumeS/BHK2016/blob/master/OME_RDF_BH2016_02.pdf
+* 14 Jun 2016 version 0.1: https://github.com/kumeS/BHK2016/blob/master/OME_RDF_BH2016_02.pdf
 
 ## Objectives
 
