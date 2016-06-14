@@ -5,6 +5,10 @@
 
 ## Tasks
 
+* Translate the OME data model described in XML into RDF
+* Add new vocabularies for electron microscopy experiments and images as an extension of RDF version of OME data model
+* Create a prototype database of electron microscopy image data obtained using RIKEN MetaDatabase
+
 ## References
 
 * The Open Microscopy Environment (OME)   http://www.openmicroscopy.org/site
