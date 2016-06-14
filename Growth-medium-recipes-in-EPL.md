@@ -20,7 +20,7 @@ For a test case, I described LB medium recipes in EPL.
 
 * Is there any guideline to split whole experimental procedure into steps and processes.
 * Should detail information of a process be written in the label of the process?
-* Is it allowed to write explanatory string for a value of keyword **time** ?
+* Is it allowed to write explanatory string (e.g. *enough time to cool* or *only the quantity needed to make a total of 1 liter*) for a value of keyword **time** or **volume** (which seem to expect a number with a unit) ?
 
 
 
