@@ -9,6 +9,9 @@
 * Add new vocabularies for electron microscopy experiments and images as an extension of RDF version of OME data model
 * Create a prototype database of electron microscopy image data obtained using RIKEN MetaDatabase
 
+## ontology design
+* The Ontology for Biomedical Investigations (OBI) and the Cellular Microscopy Phenotype Ontology (CMPO) can be used.
+
 ## References
 
 * The Open Microscopy Environment (OME)   http://www.openmicroscopy.org/site
