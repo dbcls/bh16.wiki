@@ -1,5 +1,7 @@
 `#biohdt` on Slack.
 
+https://www.youtube.com/watch?v=HMPkc725sMY
+
 ## Objectives
 
 * Improve the quality, usability, and performance of tooling for creating HDT files.
