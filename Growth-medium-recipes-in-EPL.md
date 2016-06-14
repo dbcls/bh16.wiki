@@ -8,4 +8,6 @@ I have been developing the Growth Medium Ontology which is for describing mainly
 
 ### Day 1 and 2
 
-[LB medium]()
+For a test case, I described LB medium recipes in EPL.
+
+[LB medium](https://gist.github.com/skwsm/0345ff2f249a065876c70975c4e020a9)
