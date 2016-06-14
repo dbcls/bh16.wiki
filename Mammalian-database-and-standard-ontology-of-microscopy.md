@@ -6,6 +6,7 @@
 ## Background
 * RIKEN CLST-JEOL Collaboration Center was established as an organization through the merger of the strengths of both CLST and JEOL by introducing RIKEN's program for RIKEN-industry collaboration center. The part of this collaboration center aims to develop 4D super multi-modal imaging technology combining molecular imaging to observe organ and living body, and optical/electron microscopy to analyze tissue, cell and organelle.
 * RIKEN CLST-JEOL Collaboration Center: http://www.clst.riken.jp/en/science/labs/collabo/
+* JEOL: http://www.jeol.co.jp/en/
 
 ## Tasks
 
