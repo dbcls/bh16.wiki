@@ -21,7 +21,8 @@ For a test case, I described LB medium recipes in EPL.
 * Is there any guideline how to split an experimental procedure into steps and processes.
 * Should detail information of a **process** be written in the label of the process?
 * Is it allowed to write explanatory string (e.g. *enough time to cool* or *only the quantity needed to make a total of 1 liter*) for a value of keyword **time** or **volume** (which seem to expect a number with a unit) ?
-* How to describe a resource URI for a **input**?
+* How to describe a resource URI for a value of an **input**?
+  * label is good for its readability but ambiguous especially when serializing EPL text into RDF.
 
 
 
