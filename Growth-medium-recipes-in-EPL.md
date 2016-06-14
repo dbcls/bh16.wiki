@@ -10,13 +10,16 @@ Shuichi Kawashima
 
 [EPL:Experimental Protocol Language](https://gist.github.com/inutano/163c924aec6394782cb50e54c6721bf1)
 
-### Day 1 and 2
+## Day 1 and 2
 
 For a test case, I described LB medium recipes in EPL.
 
 [LB medium](https://gist.github.com/skwsm/0345ff2f249a065876c70975c4e020a9)
 
-#### Question
+### Question
+
+* Should Detail information of a process be written in the label of the process?
+
 
 
 
