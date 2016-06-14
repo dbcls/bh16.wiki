@@ -18,6 +18,7 @@ For a test case, I described LB medium recipes in EPL.
 
 ### Question
 
+- q1
 * Should Detail information of a process be written in the label of the process?
 
 
