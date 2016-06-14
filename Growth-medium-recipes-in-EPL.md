@@ -2,6 +2,10 @@
 
 I have been developing the Growth Medium Ontology which is for describing mainly ingredients used for microbial growth media. By using GMO, I developed a Linked Open Data of only media compositions but whole recipes because GMO doesn't provide any ontology class and property which are designed are designed to describe preparation processes of media so far. If EPL can be used to describe whole process of a growth medium (and it can be automatically serialized into RDF) it would be great help to develop LOD of whole media recipes.
 
+### Member
+
+Shuichi Kawashima
+
 ### References
 
 [EPL:Experimental Protocol Language](https://gist.github.com/inutano/163c924aec6394782cb50e54c6721bf1)
