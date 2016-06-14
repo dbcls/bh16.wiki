@@ -4,6 +4,8 @@ Welcome to the [BioHackathon 2016](http://2016.biohackathon.org/) wiki!
 
 BioHackathon 2016 action items (drafted in the Google Docs at [http://tinyurl.com/bh16wg](http://tinyurl.com/bh16wg))
 
+Please summarize your intermediate reports at [http://tinyurl.com/bh16rep](http://tinyurl.com/bh16rep) for June 15
+
 * [[RDF/LOD]]
 * [[Ontology]]
 * [[Genomics]]
