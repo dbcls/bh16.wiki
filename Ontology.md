@@ -1,1 +1,1 @@
-* Mammalian database and standard ontology of microscopy
+* [[Mammalian database and standard ontology of microscopy]]
