@@ -18,8 +18,9 @@ For a test case, I described LB medium recipes in EPL.
 
 ### Question
 
-* Should Detail information of a process be written in the label of the process?
-  * Q1
+* Is there any guideline to split whole experimental procedure into steps and processes.
+* Should detail information of a process be written in the label of the process?
+* Is it allowed to write explanatory string for a value of keyword **time** ?
 
 
 
