@@ -3,6 +3,10 @@
 * Development of ontology that describes microscopy (meta)data including scanning electron microscope (SEM) data 
 * Support for existing image data framework such as OME data model which is a de facto standard microscopy image metadata  schema.
 
+## Background
+RIKEN CLST-JEOL Collaboration Center was established as an organization through the merger of the strengths of both CLST and JEOL by introducing RIKEN's program for RIKEN-industry collaboration center. The part of this collaboration center aims to develop 4D super multi-modal imaging technology combining molecular imaging to observe organ and living body, and optical/electron microscopy to analyze tissue, cell and organella. 
+RIKEN CLST-JEOL Collaboration Center: http://www.clst.riken.jp/en/science/labs/collabo/
+
 ## Tasks
 
 * Translate the OME data model described in XML into RDF
