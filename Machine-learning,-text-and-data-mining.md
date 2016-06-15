@@ -19,6 +19,7 @@ Michel Dumontier, Nuria, Tazro, Akira Kinjo,Hiroshi, Andrea Splendiani, Nobu Aok
 * Then get gene-disease associations from DisGeNet for all proteins, train classifier for "prostate cancer"; result: F-measure 0.6 (not random, but not great)
 * Generated a co-expression network (Akira)
 * Some code to automate this available at https://github.com/bio-ontology-research-group/walking-rdf-and-owl; classify a dataset using Elk, read RDF and generate graph; reproduce edge labels through reification; encode directedness or undirectness of edges in the graph structure
+* Generated an expressed genes in disease samples and disease network (Shuichi Kawashima)
 
 ## Next steps
 
