@@ -29,4 +29,8 @@ Michel Dumontier, Nuria, Tazro, Akira Kinjo,Hiroshi, Andrea Splendiani, Nobu Aok
 ## Discussion points
 
 * Need more and better use cases
-* OWL classification and inference fails in many RDF datasets due to mixing of instances and classes. Consider: 
+* OWL classification and inference fails in many RDF datasets due to mixing of instances and classes. Consider: ```
+<https://decipher.sanger.ac.uk/syndrome/43>
+      a       ncit:C7057 ;
+      sio:SIO_001279 <http://purl.obolibrary.org/obo/HP_0000750> , <http://purl.obolibrary.org/obo/HP_0001249> , <http://purl.obolibrary.org/obo/HP_0000736> .
+```
