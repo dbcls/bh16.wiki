@@ -13,9 +13,12 @@ https://www.youtube.com/watch?v=HMPkc725sMY
 
 * [HDT for C++](https://github.com/rdfhdt/hdt-cpp)
   * Fix blocking issues (Arto, Gang)
+    * [#6](https://github.com/rdfhdt/hdt-cpp/issues/6)
+    * [#12](https://github.com/rdfhdt/hdt-cpp/issues/12)
   * Improve performance and scalability (Arto):
     * https://groups.google.com/d/msg/biohdt/pK8dlTjvBkk/eGJ9SgOICAAJ
     * https://groups.google.com/d/msg/biohdt/Vx1X8Y_CBhw/eGMc6erWCAAJ
+  * Begin cleaning up the code base for C++11 compatibility (Arto)
 * [HDT for Java](https://github.com/rdfhdt/hdt-java)
   * Fix open issues:
     * [#3: Add support for named graphs](https://github.com/rdfhdt/hdt-java/issues/3)
