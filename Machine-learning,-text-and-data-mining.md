@@ -38,3 +38,4 @@ Michel Dumontier, Nuria, Tazro, Akira Kinjo,Hiroshi, Andrea Splendiani, Nobu Aok
 <http://purl.obolibrary.org/obo/HP_0000750>
       a       rdfs:Class .
 ~~~~
+For an OWL reasoner, and using the semantics of the RDFS and OWL vocabulary, http://purl.obolibrary.org/obo/HP_0000750 becomes an _instance_ in the first case, and will be a _class_ in the second. Formally, they will become completely _different_ entities (that just happen to have the same IRI). All inferences are lost.
