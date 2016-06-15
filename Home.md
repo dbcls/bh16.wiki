@@ -11,7 +11,7 @@ Please summarize your intermediate reports at [http://tinyurl.com/bh16rep](http:
 * [[Genomics]]
 * [[Omics]]
 * [[Software]]
-* [[Text and data mining]]
+* [[Machine learning, text and data mining]]
 * [[BH15 manuscript]]
 
 ## Symposium slides
