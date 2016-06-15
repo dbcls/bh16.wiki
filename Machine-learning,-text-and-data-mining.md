@@ -34,4 +34,7 @@ Michel Dumontier, Nuria, Tazro, Akira Kinjo,Hiroshi, Andrea Splendiani, Nobu Aok
 <https://decipher.sanger.ac.uk/syndrome/43>
       a       ncit:C7057 ;
       sio:SIO_001279 <http://purl.obolibrary.org/obo/HP_0000750> , <http://purl.obolibrary.org/obo/HP_0001249> , <http://purl.obolibrary.org/obo/HP_0000736> .
+
+<http://purl.obolibrary.org/obo/HP_0000750>
+      a       rdfs:Class .
 ~~~~
