@@ -25,3 +25,8 @@ Michel Dumontier, Nuria, Tazro, Akira Kinjo,Hiroshi, Andrea Splendiani, Nobu Aok
 * test code and performance with edge labels included
 * test inclusion of co-expression network
 * document code and apply to larger datasets (DisGeNet, UniProt, etc.)
+
+## Discussion points
+
+* Need more and better use cases
+* 
