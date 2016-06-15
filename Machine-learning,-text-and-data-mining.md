@@ -1,0 +1,16 @@
+# Unsupervised feature learning over Linked Open Data
+
+## Aim
+
+The aim is to test applying some unsupervised feature learning methods to RDF and OWL data.
+
+## Results
+
+* We tested the [http://arxiv.org/pdf/1403.6652v2.pdf](DeepWalk) method ([https://github.com/phanein/deepwalk](code) which learns embeddings of nodes in directed or undirected graphs.
+* Use a part of Bio2RDF consisting of human PPIs and GO annotations
+* Fully infer GO annotations over the GO structure and add to the graph
+* Convert to DeepWalk input format (adjacency list, ignoring edge labels, numeric identifiers for all nodes) and train
+* Output: embeddings for each node (vector of size N)
+* To test if something useful has been learned, label each node with "GO" or "PROTEIN" (depending on whether it's a protein or GO node), import in Weka, train logistic regression classifier; result: F-measure 0.94
+* Then get gene-disease associations from DisGeNet for all proteins, train classifier for "prostate cancer"; result: F-measure 0.6 (not random, but not great)
+* Some code to automate this available at (https://github.com/bio-ontology-research-group/walking-rdf-and-owl)
