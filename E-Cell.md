@@ -1,0 +1,3 @@
+## middle wrap-up on Wednesday morning
+- Creating E-Cell model objects with Uniprot RDF + Reactome RDF + SPARQLWrapper https://github.com/ecell/ecell4/issues/87
+- Currently I just created the protein objects and it's still far from model, but the code is short and simple thanks to SPARQL.
