@@ -5,7 +5,7 @@
 The aim is to test applying some unsupervised feature learning methods to RDF and OWL data.
 
 ## Participants
-Michel Dumontier, Nuria, Tazro, Akira Kinjo,Hiroshi, Andrea Splendiani, Nobu Aoki, Atsuko, Motoshige Takagi, Kotone Itaya, Lillian, Nori, Rob
+Michel Dumontier, Nuria, Tazro, Akira Kinjo,Hiroshi, Andrea Splendiani, Nobu Aoki, Atsuko, Motoshige Takagi, Kotone Itaya, Lillian, Nori, Rob, Shuichi Kawashima
 
 
 ## Results
