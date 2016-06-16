@@ -4,3 +4,10 @@
 
 ## Wrap-up (overall)
 ![Our goal using RDF datasource](https://raw.githubusercontent.com/kozo2/bh16/master/bh16%20E-Cell%20(5).png)
+
+### Why we need DataSource (with RDF)
+* A lot of systems biologists manually assemble their model (a time-consuming task...)
+  * At least the past E-Cell models were ..., the past E-Cell does not have a system to support such task...
+  * The need for a system to integrate multiple data source with in a rational way
+
+* RDF free us from complicated parse script
