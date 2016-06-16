@@ -30,3 +30,6 @@
 * RIKEN MetaDatabase   http://metadb.riken.jp/ 
 
 ## Achievement
+* XML-based OME (Open Microscopy Environment) data model into RDF/OWL
+* Newly defined the ontologies of physical wave, electron microscopy, microscope imaging conditions, and bio-samples.
+* Integration of our microscopy database and ontology with bio-resource database from RIKEN BRC. 
