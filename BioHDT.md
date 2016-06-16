@@ -37,6 +37,7 @@ https://www.youtube.com/watch?v=HMPkc725sMY
 ## References
 
 * http://www.rdfhdt.org/
+  * http://www.rdfhdt.org/hdt-internals/
 * https://github.com/rdfhdt
 
 ## Participants
