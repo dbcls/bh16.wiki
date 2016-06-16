@@ -16,6 +16,7 @@
 * Most fundamental (E-Cell) model is composed of “reactants”, “products”, and “the reaction rate (k)”
   * First I wrote a class [ReactomeDatasource](https://github.com/ecell/ecell4/blob/datasource/python/lib/ecell4/extra/rdfdatasource.py#L4-L58) to get these info for Yeast
   * In many cases, k is not easy to define. I skipped to get this value from DataSource.
+  * Reactome RDF has bugs for some reactions so I had no choice but to [pass such reactions](https://github.com/ecell/ecell4/blob/datasource/python/lib/ecell4/extra/rdfdatasource.py#L46-L57)
 
 
 ### TMP
