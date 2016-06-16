@@ -10,7 +10,13 @@
   * At least the past E-Cell models were ..., the past E-Cell does not have a system to support such task...
   * The need for a system to integrate multiple data source with in a rational way
 * I worked on connecting such multiple datasource and simulation model
-  * I call the connection layer class “E-Cell datasource”
+  * I call the connection layer class “E-Cell DataSource”
+
+### What is need for E-Cell DataSouce 
+* Most fundamental (E-Cell) model is composed of “reactants”, “products”, and “the reaction rate (k)”
+  * First I wrote a class ReactomeDatasource to get these info for Yeast
+
+
 
 
 ### TMP
