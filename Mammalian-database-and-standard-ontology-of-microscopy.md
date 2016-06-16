@@ -1,3 +1,8 @@
+## Participants
+* Satoshi Kume
+* Hiroshi Masuya
+* [Norio Kobayashi](https://github.com/norikoba)  (@norikoba on Slack)
+
 ## Presentation slides
 * 14 Jun 2016 version 0.1: https://github.com/kumeS/BHK2016/blob/master/OME_RDF_BH2016_02.pdf
 
@@ -25,12 +30,7 @@
 * The Open Microscopy Environment (OME)   http://www.openmicroscopy.org/site
 * RIKEN MetaDatabase   http://metadb.riken.jp/ 
 
-## Participants
 
-* Satoshi Kume
-* Hiroshi Masuya
-* [Norio Kobayashi](https://github.com/norikoba)  (@norikoba on Slack)
 
 ## Achievement
-
 
