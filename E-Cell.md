@@ -15,8 +15,7 @@
 ### What is need for E-Cell DataSouce 
 * Most fundamental (E-Cell) model is composed of “reactants”, “products”, and “the reaction rate (k)”
   * First I wrote a class ReactomeDatasource to get these info for Yeast
-
-
+  * In many cases, k is not easy to define. I skipped to get this value from DataSource.
 
 
 ### TMP
