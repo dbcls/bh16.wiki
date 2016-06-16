@@ -9,5 +9,10 @@
 * A lot of systems biologists manually assemble their model (a time-consuming task...)
   * At least the past E-Cell models were ..., the past E-Cell does not have a system to support such task...
   * The need for a system to integrate multiple data source with in a rational way
+* I worked on connecting such multiple datasource and simulation model
+  * I call the connection layer class “E-Cell datasource”
 
-* RDF free us from complicated parse script
+
+### TMP
+* RDF free us from complicated flatfile parse scripts
+  * 
