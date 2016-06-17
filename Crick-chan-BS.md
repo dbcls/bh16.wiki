@@ -4,8 +4,16 @@
 ## Crick-chan BS URL
 [Available Here!](http://link.g-language.org/crickchan-bs/)
 
-## Crick-chan's Introduction PDF
-[Available Here!](http://link.g-language.org/crick-chan/summary/tmp/tmp1466150066_rep.pdf)
+## Crick-chan's Demo queries and Introduction PDF
+- Oh I am so tired. How have you been Crick-chan?
+- I love you Crick-chan.
+- How many stone steps are there in Mt. Haguro?
+- What are the recent trends in the topic of "interoperability of biological databases"?
+- Who are the leaders in the field of "Semantic Web"?
+- What are the recent trends of "Toshiaki Katayama"?
+- What is the enzyme regulation of Cas9?
+- Can you write an Introduction on the topic of "Semantic Web" for biology?
+- [PDF Available Here!](http://link.g-language.org/crick-chan/summary/tmp/tmp1466150066_rep.pdf)
 
 ## Introduction
 
