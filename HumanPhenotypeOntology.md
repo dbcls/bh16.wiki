@@ -1,4 +1,4 @@
-Discussion on [#hpo](https://biohack16.slack.com/messages/hpo/)
+Discussion on [#hpo](https://biohack16.slack.com/messages/hpo/)  
 Project on [CrowdIn](https://crowdin.com/project/hpo-translation/ja)
 
 ## Progress of localization of HPO in Japanese
