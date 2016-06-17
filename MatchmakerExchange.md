@@ -7,7 +7,7 @@ Discussion on [#mme](https://biohack16.slack.com/messages/mme/)
 ## Connecting MME servers (Soichi, Sadahiro, Fujiwara)
 * J-RARE patient registry (Soichi)
   * MME node running with test data of Marphan syndrome patients
-  * Patient data in JSON format
+  * Test data of Marphan syndrome patients in JSON format
     * [Sample JSON file](https://github.com/ga4gh/mme-apis/blob/hotfix/v1.0b/testing/benchmark_patients.json)
   * Contact (name, institution, href), sex, age of onset, disorders, features (116 HPO terms related to Marphan syndrome in phenotype_annotation.tab provided at http://human-phenotype-ontology.github.io/downloads.html)
   * Will prepare "real" data by using J-RARE patient registry data.
