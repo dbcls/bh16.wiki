@@ -1,4 +1,12 @@
 ## What we did for SPARQL Builder project
+### Members
+* Atsuko Yamaguchi
+* Norio Kobayashi
+* Kouji Kozaki
+* Yasunori Yamamoto
+* Hiroshi Masuya
+* Kai Lenz (remote)
+
 ### How to generate SBM(SPARQL Builder Metadata) efficiently 
 * SBM: metadata for SPARQL endpoint including a list of classes, a list of properties, a list of class-class relations, and their statistical values (i.e. #triples)
 * We found that the most time-consuming part of the program to obtaion SBM is the procedure to generate a list of class-class relations by some experiment.
