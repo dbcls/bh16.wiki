@@ -26,11 +26,12 @@ Discussion on [#mme](https://biohack16.slack.com/messages/mme/)
 * Draft proposal (Mizuki, Yoshinobu)
   * [Spreadsheet](https://goo.gl/jxa6nR)
   * [Cancer patients](https://goo.gl/euNRdv)
-    * Sample data: [LU1] [LU9] [MO10]
+    * Sample data: [[LU1](https://goo.gl/8advaJ)] [[LU9](https://goo.gl/j8nm0F)] [[MO10](https://goo.gl/Ck1jPa)]
   * [Clinical trials](https://goo.gl/KwPqbs)
-    * Sample data: [CT8] [CT13] [CT15]
+    * Sample data: [[CT8](https://goo.gl/tjGR85)] [[CT13](https://goo.gl/3emBna)] [[CT15](https://goo.gl/XwUr9y)]
+    * (The concept of this is different from that of the original MME API. In this case, search request will be performed using above patient data against this clinical trial data. Search response will be a list of clinical trials that the patient potentially can be enrolled.)
 * Notes:
-  * To discuss with Obi Griffith and Nuria Lopez-Bigas
+  * Benedict Paten: should discuss proposal with Obi Griffith and Nuria Lopez-Bigas
   * Look into HL7 FHIR, e.g. https://www.hl7.org/fhir/medicationadministration.html
   * Current GA4GH metadata https://github.com/ga4gh/schemas/blob/master/src/main/proto/ga4gh/metadata.proto 
   * Draft version of MME API proposal, with filtering: https://github.com/ga4gh/mme-apis/blob/version2-mock/version2/overview.md 
