@@ -27,7 +27,7 @@ This figure shows our goal (mainly) using RDF for our biochemical simulation pla
 I could NOT touch Rule-based modeling during hackathon...
 - Rule-based modeling is used to handle the combinatorial complexity in signal transduction networks.
   - For example, binding-unbinding reaction that depends on phosphorylated-unphosphorylated state.
-  - Multi phosphorylated domains cause a combinatorial explosion for such reaction.
+  - Multi phosphorylated domains cause a combinatorial explosion for such reactions.
   - Rule-based model indirectly specify such domain, and computationaly generate the combination.
 - RDF datasource may help automatically create such rule-based model.
   - Uniprot has domain info like http://www.uniprot.org/uniprot/P16892
