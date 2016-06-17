@@ -46,3 +46,7 @@ The purpose of this project is to allow instances of Noctua to be used without u
 
 * https://github.com/geneontology/noctua/issues/283 ; Open, 75%?
   * Continuing previous work with Textpresso, looking at intermediate solution to test process
+
+### Remaining time
+
+What time is left will be spent on working on generalizing the remote annotation import functionality in Noctua (/tractorbeam). This will include refinements to the two above items, as well as implementing bulk remote model/annotation pushes from resource that we've talked to (e.g. Reactome, https://github.com/geneontology/noctua/issues/37).
