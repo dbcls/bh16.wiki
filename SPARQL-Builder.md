@@ -12,6 +12,9 @@
     * A measure to give a priority to classes should be considered more deeply.
   * Merge classes using subClassOf
     * Using a common ancestor, some classes may be merged into one ancestor class.
+    * To do so, the system should have ontologies used to describe classes, properties of the dataset.
 
-## Preparation for connecting Yummy/UmakaData
+## Preparation for connecting Yummy/UmakaData in future
+* Yummy/UmakaData has API　for providing a list of SPARQL endpoints by narrowing many SPARQL endpoints down using some conditions.
+* SPARQL Builder has a plan to obtain only Yummy SPARQL endpoints.
 
