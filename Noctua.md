@@ -22,7 +22,7 @@ The purpose of this project is to create a bootstrap/orchestration system to qui
   * These ansible playbooks will also provide future documentation for the project
   * The playbooks themselves are currently being kept at https://github.com/geneontology/ansible-machine-bootstrap due to them being more generally applicable for the GO
 
-As part of this solution, we were also able to close a similar ticket for AmiGO (https://github.com/geneontology/amigo/issues/340), giving us a turnkey solution for a non-trivial annotation creation and browsing system.
+As part of this solution, we were also able to close a similar ticket for AmiGO (https://github.com/geneontology/amigo/issues/340), giving us an easy turnkey solution for a complete annotation creation and browsing system.
 
 ## Generalize editor
 
