@@ -29,7 +29,7 @@ I could NOT touch Rule-based modeling during hackathon...
   - For example, binding-unbinding reaction that depends on phosphorylated-unphosphorylated state.
   - Multi phosphorylated domains cause a combinatorial explosion for such reactions.
   - Rule-based model indirectly specify such domain, and computationaly generate the combination.
-- RDF datasource may help automatically create such rule-based model.
+- RDF datasource may help create such rule-based model automatically.
   - Uniprot has domain info like http://www.uniprot.org/uniprot/P16892
   - And sometimes Uniprot function description has such phosphorylatinal info, but is not decomposed to RDF.
   - So still needs the help of language-understanding software like click-chan, or other datasource.
