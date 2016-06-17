@@ -8,7 +8,7 @@
 * Kai Lenz (remote)
 
 ### How to generate SBM(SPARQL Builder Metadata) efficiently 
-* SBM: metadata for SPARQL endpoint including a list of classes, a list of properties, a list of class-class relations, and their statistical values (i.e. #triples)
+* SBM: metadata for SPARQL endpoint (http://sparqlbuilder.org) including a list of classes, a list of properties, a list of class-class relations, and their statistical values (i.e. #triples)
 * We found that the most time-consuming part of the program to obtaion SBM is the procedure to generate a list of class-class relations by some experiment.
 * By detailed investigation, we see that the numbers of combinations of classes are very large for some properties. For example,
   * SPARQL endpoint: http://www.ebi.ac.uk/rdf/services/biosamples/sparql
