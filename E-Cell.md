@@ -3,7 +3,9 @@
 - Currently I just created the protein objects and it's still far from model, but the code is short and simple thanks to SPARQL.
 
 ## Wrap-up (overall)
+Our goal (mainly) using RDF
 ![Our goal using RDF datasource](https://raw.githubusercontent.com/kozo2/bh16/master/bh16%20E-Cell%20(5).png)
+
 
 ### Why we need DataSource (with RDF)
 * A lot of systems biologists manually assemble their model (a time-consuming task...)
