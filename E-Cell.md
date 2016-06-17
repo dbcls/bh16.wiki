@@ -3,7 +3,7 @@
 - Currently I just created the protein objects and it's still far from model, but the code is short and simple thanks to SPARQL.
 
 ## Wrap-up (overall)
-This figure shows our goal (mainly) using RDF
+This figure shows our goal (mainly) using RDF for our biochemical simulation platform [E-Cell](https://github.com/ecell/ecell4/)
 ![Our goal using RDF datasource](https://raw.githubusercontent.com/kozo2/bh16/master/bh16%20E-Cell%20(5).png)
 
 - Our goal is creating a support system for modeling.
