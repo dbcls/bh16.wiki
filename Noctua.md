@@ -1,4 +1,4 @@
-Interested: Seth, Nakao (and discussion with Kim)
+Interested: Seth, Nakao (, and discussion with Kim)
 
 ## The Noctua constellation
 
@@ -34,7 +34,7 @@ The purpose of this project is to allow instances of Noctua to be used without u
 
 * https://github.com/geneontology/noctua/issues/316 ; Open, Noctua side likely ~90%
  * After some discussion and trials of adding the JS client to Noctua, we abandoned it due to (likely) library intractable library interference in the client (boo jQuery and friends).
- * Looking at previous work on Galaxy and AmiGO, it was proposed that a light-weight
+ * Looking at previous work on Galaxy and AmiGO, it was proposed that a light-weight argument pass-through system could be easy to implement and beneficial to both projects
  * The Noctua portion of this moved very quickly, riding on previous work done for Textpresso
 
 ### Textpresso Central
