@@ -31,3 +31,6 @@ I could NOT touch Rule-based modeling during hackathon...
   - Rule-based model indirectly specify such domain, and computationaly generate the combination.
 - RDF datasource may help automatically create such rule-based model.
   - Uniprot has domain info like http://www.uniprot.org/uniprot/P16892
+  - And sometimes Uniprot function description has such phosphorylatinal info, but is not decomposed to RDF.
+  - So still needs the help of language-understanding software like click-chan, or other datasource.
+ 
