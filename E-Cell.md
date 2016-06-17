@@ -33,4 +33,8 @@ I could NOT touch Rule-based modeling during hackathon...
   - Uniprot has domain info like http://www.uniprot.org/uniprot/P16892
   - And sometimes Uniprot function description has such phosphorylatinal info, but is not decomposed to RDF.
   - So still needs the help of language-understanding software like click-chan, or other datasource.
- 
+- There is an ontology for describing rule-based model [RBMO](https://github.com/rulebased/rbmo/)
+  - But there was no time to annotate my model with this RBMO...
+
+### Conclusion
+
