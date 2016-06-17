@@ -24,7 +24,10 @@ This figure shows our goal (mainly) using RDF for our biochemical simulation pla
   * I also wrote a class [UniprotDatasource](https://github.com/ecell/ecell4/blob/datasource/python/lib/ecell4/extra/rdfdatasource.py#L60-L96) . But this just get all Uniprot IDs and its gene name for a NCBI Taxonomy ID argument.
 
 ### Rule-based modeling
+I could NOT touch Rule-based modeling during hackathon...
 - Rule-based modeling is used to handle the combinatorial complexity in signal transduction networks.
   - For example, binding-unbinding reaction that depends on phosphorylated-unphosphorylated state.
   - Multi phosphorylated domain cause the combinatorial explosion.
-  - Rule-based model indirectly specify such domain, and computationaly generate the network model.
+  - Rule-based model indirectly specify such domain, and computationaly generate the combination.
+- RDF datasource may help automatically create such rule-based model.
+  - Uniprot has domain info like http://www.uniprot.org/uniprot/P16892
