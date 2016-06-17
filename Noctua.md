@@ -1,5 +1,11 @@
 Interested: Seth, Nakao (and some discussion with Kim)
 
+## The Noctua constellation
+
+https://en.wikipedia.org/wiki/Noctua_(constellation)
+
+<a title="Sidney Hall [Public domain], via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File%3ASidney_Hall_-_Urania's_Mirror_-_Noctua%2C_Corvus%2C_Crater%2C_Sextans_Urani%C3%A6%2C_Hydra%2C_Felis%2C_Lupus%2C_Centaurus%2C_Antlia_Pneumatica%2C_Argo_Navis%2C_and_Pyxis_Nautica_(whole_card).jpg"><img width="512" alt="Sidney Hall - Urania&#039;s Mirror - Noctua, Corvus, Crater, Sextans Uraniæ, Hydra, Felis, Lupus, Centaurus, Antlia Pneumatica, Argo Navis, and Pyxis Nautica (whole card)" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Sidney_Hall_-_Urania%27s_Mirror_-_Noctua%2C_Corvus%2C_Crater%2C_Sextans_Urani%C3%A6%2C_Hydra%2C_Felis%2C_Lupus%2C_Centaurus%2C_Antlia_Pneumatica%2C_Argo_Navis%2C_and_Pyxis_Nautica_%28whole_card%29.jpg/512px-thumbnail.jpg"/></a>
+
 ## Turnkey deployment for Noctua instances (success)
 
 The purpose of this project is to create a bootstrap/orchestration system to quickly deploy the Noctua stack for new users with different user cases and ontology needs. 
@@ -22,11 +28,16 @@ The purpose of this project is to allow instances of Noctua to be used without u
   * Will be further refined on user feedback
   * The default ontologies for this instance are still being decided
 
-## Add pubannotation.org connection
+## Add connections with external markup/paper annotation resources
 
-thinking: 1%
+### PubAnnotation
 
-## Noctua constellation
-https://en.wikipedia.org/wiki/Noctua_(constellation)
+* https://github.com/geneontology/noctua/issues/316 ; Open, Noctua side likely ~90%
+ * After some discussion and trials of adding the JS client to Noctua, we abandoned it due to (likely) library intractable library interference in the client (boo jQuery and friends).
+ * Looking at previous work on Galaxy and AmiGO, it was proposed that a light-weight
+ * The Noctua portion of this moved very quickly, riding on previous work done for Textpresso
 
-<a title="Sidney Hall [Public domain], via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File%3ASidney_Hall_-_Urania's_Mirror_-_Noctua%2C_Corvus%2C_Crater%2C_Sextans_Urani%C3%A6%2C_Hydra%2C_Felis%2C_Lupus%2C_Centaurus%2C_Antlia_Pneumatica%2C_Argo_Navis%2C_and_Pyxis_Nautica_(whole_card).jpg"><img width="512" alt="Sidney Hall - Urania&#039;s Mirror - Noctua, Corvus, Crater, Sextans Uraniæ, Hydra, Felis, Lupus, Centaurus, Antlia Pneumatica, Argo Navis, and Pyxis Nautica (whole card)" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Sidney_Hall_-_Urania%27s_Mirror_-_Noctua%2C_Corvus%2C_Crater%2C_Sextans_Urani%C3%A6%2C_Hydra%2C_Felis%2C_Lupus%2C_Centaurus%2C_Antlia_Pneumatica%2C_Argo_Navis%2C_and_Pyxis_Nautica_%28whole_card%29.jpg/512px-thumbnail.jpg"/></a>
+### Textpresso Central
+
+* https://github.com/geneontology/noctua/issues/283 ; Open, 75%?
+  * Continuing previous work with Textpresso, looking at intermediate solution to test process
