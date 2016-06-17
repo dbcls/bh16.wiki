@@ -12,7 +12,7 @@ This figure shows our goal (mainly) using RDF for our biochemical simulation pla
 - Our goal is creating a support system for modeling.
 - This system allow modelers to select and combine DataSource freely.
   - And help modelers to create preliminary model.
-- I implemented some RDF DataSource classes for E-Cell during this hackathon.
+- I implemented some RDF DataSource classes for E-Cell.
 
 ### What I coded for E-Cell DataSouce 
 * Most fundamental (E-Cell) model is composed of “reactants”, “products”, and “the reaction rate (we call it 'k' for short)”
