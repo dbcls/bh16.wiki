@@ -35,6 +35,8 @@ The purpose of this project is to allow instances of Noctua to be used without u
 
 ## Add connections with external markup/paper annotation resources
 
+Added playground section looking at kick outs.
+
 ### PubAnnotation
 
 * https://github.com/geneontology/noctua/issues/316 ; Open, Noctua side likely ~90%
