@@ -15,7 +15,7 @@ As part of this solution, we were also able to close a similar ticket for AmiGO 
 
 ## Generalize editor
 
-The purpose of this project is to 
+The purpose of this project is to allow instances of Noctua to be used without unnecessary confusion by non-GO modelers.
 
 * https://github.com/geneontology/noctua/issues/305 ; Open, but 99%
   * The code portion of this small project is done, adding an additional "context" that removes a lot of the GO-specific sections;
@@ -23,6 +23,7 @@ The purpose of this project is to
   * The default ontologies for this instance are still being decided
 
 ## Add pubannotation.org connection
+
 thinking: 1%
 
 ## Noctua constellation
