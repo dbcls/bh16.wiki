@@ -1,5 +1,12 @@
 Interested: Seth, Nakao (, and discussion with Kim)
 
+Noctua: Collaborative editing of RDF instance graphs,
+and modeling biological processes
+
+https://github.com/geneontology/noctua
+http://noctua.berkeleybop.org
+http://create.monarchinitiative.org
+
 ## The Noctua constellation
 
 https://en.wikipedia.org/wiki/Noctua_(constellation)
