@@ -37,7 +37,7 @@ Michel Dumontier, Nuria, Tazro, Akira Kinjo, Nobu Aoki, Atsuko, Motoshige Takagi
 ~~~~
 <https://decipher.sanger.ac.uk/syndrome/43>
       a       ncit:C7057 ;
-      sio:SIO_001279 <http://purl.obolibrary.org/obo/HP_0000750> , <http://purl.obolibrary.org/obo/HP_0001249> , <http://purl.obolibrary.org/obo/HP_0000736> .
+      sio:SIO_001279 <http://purl.obolibrary.org/obo/HP_0000750> .
 
 <http://purl.obolibrary.org/obo/HP_0000750>
       a       rdfs:Class .
