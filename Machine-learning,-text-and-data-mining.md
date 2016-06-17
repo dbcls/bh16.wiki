@@ -44,6 +44,20 @@ Michel Dumontier, Nuria, Tazro, Akira Kinjo, Nobu Aoki, Atsuko, Motoshige Takagi
 ~~~~
 For an OWL reasoner, and using the semantics of the RDFS and OWL vocabulary, http://purl.obolibrary.org/obo/HP_0000750 becomes an _instance_ in the first case, and will be a _class_ in the second. Formally, they will become completely _different_ entities (that just happen to have the same IRI). All inferences are lost.
 
+A better way to represent this is:
+~~~~
+<https://decipher.sanger.ac.uk/syndrome/43>
+      a       ncit:C7057 ;
+      sio:SIO_001279 <http://purl.obolibrary.org/obo/HP_0000750_instance> , <http://purl.obolibrary.org/obo/HP_0001249_instance> , <http://purl.obolibrary.org/obo/HP_0000736_instance> .
+
+<http://purl.obolibrary.org/obo/HP_0000750_instance>
+      a      <http://purl.obolibrary.org/obo/HP_0000750> .
+
+<http://purl.obolibrary.org/obo/HP_0000750>
+      a       rdfs:Class .
+
+~~~~
+
 # Semantic Haiku
 
 Based on last year's Semantic Haiku project, implemented a Twitter bot that crawls SPARQL endpoints for haikus and posts them to Twitter.
