@@ -1,3 +1,7 @@
+# Participants
+Kim, Nico, Mark, Nuria, Michel
+
+# Themes
 * To update LODQA configuration for updated datasets
   * DisGeNET (done)
   * Bio2RDF (lexical indexing is done, configuration to be done)
