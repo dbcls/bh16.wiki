@@ -42,7 +42,7 @@ I could NOT touch Rule-based modeling during hackathon...
 - But pathway RDF is still undeveloped.
   - Reactome RDF is too old (RDF: ver49, The latest Reactome: ver56)
   - Reactome pathways are limited for some organisms
-  - PathwayCommons pathways are limited for human
+  - PathwayCommons pathways has rich info but are limited for human
   - expect wikipathways RDF, or create pathways in wikidata?
 - Auto create or annotate for Rule-based modeling is difficult for now.
   - needs more integration or click-chan.
