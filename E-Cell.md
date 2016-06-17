@@ -31,7 +31,7 @@ I could NOT touch Rule-based modeling during hackathon...
   - Rule-based model indirectly specify such domain, and computationaly generate the combination.
 - RDF datasource may help to create such rule-based model automatically.
   - Uniprot has domain info like http://www.uniprot.org/uniprot/P16892
-  - And sometimes Uniprot function description has such phosphorylatinal info, but is not decomposed to RDF.
+  - And Uniprot RDF has [Binding_Site_Annotation class](http://www.uniprot.org/core/Binding_Site_Annotation), but it is difficult to create **Rule** just from RDF.
   - So still needs the help of language-understanding software like click-chan, or other datasource.
 - There is an ontology for describing rule-based model [RBMO](https://github.com/rulebased/rbmo/)
   - But there was no time to annotate my model with this RBMO...
