@@ -8,6 +8,10 @@
   * The number of classes for subjects with the property: 3
   * The number of classes for objects with the property: 12445
 * Some ideas for the problem:
-  * Give a priority to classes whose instances are many. In the other words, cut small classes.
-    * i
-  * Merge classes 
+  * Give a priority to classes whose instances are many. In the other words, ignore small classes.
+    * A measure to give a priority to classes should be considered more deeply.
+  * Merge classes using subClassOf
+    * Using a common ancestor, some classes may be merged into one ancestor class.
+
+## Preparation for connecting Yummy/UmakaData
+
