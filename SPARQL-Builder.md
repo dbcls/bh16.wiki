@@ -5,6 +5,6 @@
 * By detailed investigation, we see that the numbers of combinations of classes are very large for some properties. For example,
   * SPARQL endpoint: http://www.ebi.ac.uk/rdf/services/biosamples/sparql
   * propery: http://rdf.ebi.ac.uk/terms/biosd/has-sample-attribute
-  * The number of types for subjects with the property: 3
-  * The number of types for objects with the property: 12445
+  * The number of classes for subjects with the property: 3
+  * The number of classes for objects with the property: 12445
 
