@@ -1,19 +1,26 @@
 Interested: Seth, Nakao (and some discussion with Kim)
 
-## Turnkey deployment for Noctua instances 
+## Turnkey deployment for Noctua instances (success)
+
+The purpose of this project is to create a bootstrap/orchestration system to quickly deploy the Noctua stack for new users with different user cases and ontology needs. 
 
 * https://github.com/geneontology/noctua/issues/227 ; Closed
-* AWS/ansible part: 75%, 
-  * needs debugging and data loader (in progess); 
-* Docker/ansible part 75%?
-  * user transformation from AWS needs debugging, but apparently working; 
-  * https://github.com/geneontology/ansible-machine-bootstrap
-  * also making version jump to ubuntu 16.04
+  * AWS/ansible part: 99%; could use more debugging
+    * Successful migration to the new Ubuntu LTS 16.04
+  * Docker/ansible part 95%?; we decided not to finish pursuit of the Dockerfile deployment due to test machine constraints, but it seemed to be working last we checked
+  * These ansible playbooks will also provide future documentation for the project
+  * The playbooks themselves are currently being kept at https://github.com/geneontology/ansible-machine-bootstrap due to them being more generally applicable for the GO
+
+As part of this solution, we were also able to close a similar ticket for AmiGO (https://github.com/geneontology/amigo/issues/340), giving us a turnkey solution for a non-trivial annotation creation and browsing system.
 
 ## Generalize editor
-0%
 
-* https://github.com/geneontology/noctua/issues/305 
+The purpose of this project is to 
+
+* https://github.com/geneontology/noctua/issues/305 ; Open, but 99%
+  * The code portion of this small project is done, adding an additional "context" that removes a lot of the GO-specific sections;
+  * Will be further refined on user feedback
+  * The default ontologies for this instance are still being decided
 
 ## Add pubannotation.org connection
 thinking: 1%
