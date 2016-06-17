@@ -18,7 +18,7 @@ Discussion on [#mme](https://biohack16.slack.com/messages/mme/)
   * https://drive.google.com/open?id=0B5192msy6btAOVhYYUdpLUVVX0U
 
 ## Privacy protection (Masanobu, Hiroki)
-* Created prototype using inner product (Masanobu, Hiroki): [GitHub repo](https://github.com/cBioLab/secure-innerproduct)
+* Created prototype using homomorphic encryption (inner product) to not disclose query (Masanobu, Hiroki): [GitHub repo](https://github.com/cBioLab/secure-innerproduct)
 * ~45 sec to encrypt the query + ~25 sec/1000 patients on server
 * Currently return the numerator of the Jaccard metric for the phenotype similarity score
 
