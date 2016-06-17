@@ -17,4 +17,4 @@ HPO-Japanese will be published with composed by (1) expert localization, (2) dic
     * Will be used in J-RARE Matchmaker exchange reference server
   * Approval by each medical society in each field in Japan
   * Translation of lay terms in HPO
- 
+    * Translation of lay terms is very important for choosing HPO-Japanese terms to describe patients' phenotypes by themselves.
