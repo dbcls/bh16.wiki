@@ -44,3 +44,5 @@ I could NOT touch Rule-based modeling during hackathon...
   - Reactome does NOT have E.coli pathway
   - PathwayCommons pathways are limited for human
   - expect wikipathways RDF, or create pathways in wikidata?
+- Auto create or annotate for Rule-based modeling is difficult for now.
+  - needs more integration or click-chan.
