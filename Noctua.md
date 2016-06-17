@@ -24,7 +24,7 @@ The purpose of this project is to create a bootstrap/orchestration system to qui
 
 As part of this solution, we were also able to close a similar ticket for AmiGO (https://github.com/geneontology/amigo/issues/340), giving us an easy turnkey solution for a complete annotation creation and browsing system.
 
-## Generalize editor
+## Generalize editor (success)
 
 The purpose of this project is to allow instances of Noctua to be used without unnecessary confusion by non-GO modelers.
 
@@ -33,7 +33,7 @@ The purpose of this project is to allow instances of Noctua to be used without u
   * Will be further refined on user feedback
   * The default ontologies for this instance are still being decided
 
-## Add connections with external markup/paper annotation resources
+## Add connections with external markup/paper annotation resources (partial)
 
 Added playground section looking at kick outs.
 
