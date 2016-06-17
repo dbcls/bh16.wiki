@@ -1,4 +1,4 @@
-Interested: Seth, Nakao (, and discussion with Kim)
+Interested: Seth (@kltm), Nakao (@nakao), and discussion with Kim (@jdkim)
 
 Noctua: Collaborative editing of RDF instance graphs,
 and modeling biological processes
