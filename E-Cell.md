@@ -11,7 +11,7 @@ This figure shows our goal (mainly) with RDF for our biochemical simulation plat
 
 - Our goal is creating a support system for modeling.
 - This system allow modelers to select and combine DataSource freely.
-  - And help modelers to create preliminary model.
+  - And help modelers to create preliminary model automatically.
 - I implemented some RDF DataSource classes for E-Cell.
 
 ### Result
