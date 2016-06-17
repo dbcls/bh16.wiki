@@ -14,7 +14,7 @@ This figure shows our goal (mainly) using RDF for our biochemical simulation pla
   - And help modelers to create preliminary model.
 - I implemented some DataSource classes for E-Cell during this hackathon.
 
-### What is need for E-Cell DataSouce 
+### What I coded for E-Cell DataSouce 
 * Most fundamental (E-Cell) model is composed of “reactants”, “products”, and “the reaction rate (we call it 'k' for short)”
   * First I wrote a class [ReactomeDatasource](https://github.com/ecell/ecell4/blob/datasource/python/lib/ecell4/extra/rdfdatasource.py#L4-L58) to get such info for Yeast
   * Our current target is E.coli but Reactome does NOT have E.coli pathway, so I used [Yeast](https://github.com/ecell/ecell4/blob/datasource/python/lib/ecell4/extra/rdfdatasource.py#L103-L104) for now.
