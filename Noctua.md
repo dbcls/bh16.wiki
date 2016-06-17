@@ -3,15 +3,13 @@ Interested: Seth, Nakao (, and discussion with Kim)
 Noctua: Collaborative editing of RDF instance graphs,
 and modeling biological processes
 
-https://github.com/geneontology/noctua
-http://noctua.berkeleybop.org
-http://create.monarchinitiative.org
-
-## The Noctua constellation
-
-https://en.wikipedia.org/wiki/Noctua_(constellation)
+* https://github.com/geneontology/noctua
+* http://noctua.berkeleybop.org
+* http://create.monarchinitiative.org
 
 <a title="Sidney Hall [Public domain], via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File%3ASidney_Hall_-_Urania's_Mirror_-_Noctua%2C_Corvus%2C_Crater%2C_Sextans_Urani%C3%A6%2C_Hydra%2C_Felis%2C_Lupus%2C_Centaurus%2C_Antlia_Pneumatica%2C_Argo_Navis%2C_and_Pyxis_Nautica_(whole_card).jpg"><img width="512" alt="Sidney Hall - Urania&#039;s Mirror - Noctua, Corvus, Crater, Sextans Uraniæ, Hydra, Felis, Lupus, Centaurus, Antlia Pneumatica, Argo Navis, and Pyxis Nautica (whole card)" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Sidney_Hall_-_Urania%27s_Mirror_-_Noctua%2C_Corvus%2C_Crater%2C_Sextans_Urani%C3%A6%2C_Hydra%2C_Felis%2C_Lupus%2C_Centaurus%2C_Antlia_Pneumatica%2C_Argo_Navis%2C_and_Pyxis_Nautica_%28whole_card%29.jpg/512px-thumbnail.jpg"/></a>
+
+[The Noctua (little owl) constellation](https://en.wikipedia.org/wiki/Noctua_(constellation))
 
 ## Turnkey deployment for Noctua instances (success)
 
