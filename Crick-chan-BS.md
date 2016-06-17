@@ -1,6 +1,9 @@
 # Crick-chan BS - a question answering system with domain knowledge
 * Participants: Kotone Itaya, Nobuaki Kono, Yuki Yoshida, and Kazuharu Arakawa (Institute for Advanced Biosciences, Keio University)
 
+## Crick-chan BS URL
+[Available Here!](http://link.g-language.org/crickchan-bs/)
+
 ## Crick-chan's Introduction PDF
 [Available Here!](http://link.g-language.org/crick-chan/summary/tmp/tmp1466150066_rep.pdf)
 
