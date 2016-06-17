@@ -1,4 +1,4 @@
-Interested: Seth, Nakao, 
+Interested: Seth, Nakao (and some discussion with Kim)
 
 ## Turnkey deployment for Noctua instances 
 
