@@ -22,8 +22,10 @@ Crick-chan can identify key words and their trends about a given topic, or a per
 
 ### Artificial Intelligence
 Crick-chan can now learn how to use web-based databases. By showing her the 
+
 1. URL of database
 2. Two example query keywords that will produce successful search results
+
 She can "learn" how to use the web database and extracts the information.
 
 No more coding to use different web pages!!
