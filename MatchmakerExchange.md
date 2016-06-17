@@ -15,7 +15,7 @@ Discussion on [#mme](https://biohack16.slack.com/messages/mme/)
   * Exchanged API key to connect to PhenomeCentral
 * CaseReportMatcher (Fujiwara)
   * Mostly set up
-  * https://drive.google.com/file/d/0B5192msy6btAdGdydUpQR2xEREE/view?usp=sharing
+  * https://drive.google.com/open?id=0B5192msy6btAOVhYYUdpLUVVX0U
 
 ## Privacy protection (Masanobu, Hiroki)
 * Created prototype using inner product (Masanobu, Hiroki): [GitHub repo](https://github.com/cBioLab/secure-innerproduct)
@@ -51,4 +51,4 @@ Discussion on [#mme](https://biohack16.slack.com/messages/mme/)
 * [Cancer genetics proposal spreadsheet](https://goo.gl/jxa6nR)
   * [Cancer patient data model](https://goo.gl/euNRdv)
   * [Clinical trial data model](https://goo.gl/KwPqbs)
-* [CaseReportMatcher](https://drive.google.com/file/d/0B5192msy6btAdGdydUpQR2xEREE/view?usp=sharing) for finding relevant MEDLINE articles
+* [CaseReportMatcher](https://drive.google.com/open?id=0B5192msy6btAOVhYYUdpLUVVX0U) for finding relevant MEDLINE articles
