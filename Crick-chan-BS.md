@@ -30,7 +30,7 @@ She can "learn" how to use the web database and extracts the information.
 
 No more coding to use different web pages!!
 
-
+See the [autosearch repository](https://github.com/ktnyt/autosearch) for more information.
 
 
 
