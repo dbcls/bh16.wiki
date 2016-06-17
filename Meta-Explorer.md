@@ -1,6 +1,6 @@
 ## Meta Explorer 
 
-Simple interface to query Uniprot and BioCyc database and aggregate functional information for a list of 
+Simple interface to query Uniprot and BioCyc databases and aggregate functional information for a list of 
 proteins, with a focus on microbial genomes and metagenomics.
 
 GitHub page: [https://github.com/fstrozzi/meta-explorer](https://github.com/fstrozzi/meta-explorer)
