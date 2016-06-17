@@ -32,7 +32,7 @@ I could NOT touch Rule-based modeling during hackathon...
 - RDF datasource may help to create such rule-based model automatically.
   - Uniprot has domain info like http://www.uniprot.org/uniprot/P16892
   - And Uniprot RDF has [Binding_Site_Annotation class](http://www.uniprot.org/core/Binding_Site_Annotation), but it is difficult to create **Rule** just from this classification.
-  - So still needs the help of language-understanding software like click-chan, or other datasource.
+  - So still needs the help of language-understanding software like click-chan, or other datasource ([phosphositeplus biopax](http://www.phosphosite.org/staticDownloads.action) might help this).
 - There is an ontology for describing rule-based model [RBMO](https://github.com/rulebased/rbmo/)
   - But there was no time to annotate my model with this RBMO...
 
