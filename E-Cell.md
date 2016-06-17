@@ -16,7 +16,7 @@ This figure shows our goal (mainly) with RDF for our biochemical simulation plat
 
 ### What I coded for E-Cell DataSouce 
 * Most fundamental (E-Cell) model is composed of “**reactants**”, “**products**”, and “**the reaction rate** (we call it 'k' for short)”
-  * First I wrote a class [ReactomeDatasource](https://github.com/ecell/ecell4/blob/datasource/python/lib/ecell4/extra/rdfdatasource.py#L4-L58) to get such reaction info for Yeast
+  * First I wrote a Python class [ReactomeDatasource](https://github.com/ecell/ecell4/blob/datasource/python/lib/ecell4/extra/rdfdatasource.py#L4-L58) to get such reaction info for Yeast
   * Our current target is E.coli but Reactome does NOT have E.coli pathway, so I used [Yeast](https://github.com/ecell/ecell4/blob/datasource/python/lib/ecell4/extra/rdfdatasource.py#L103-L104) instead.
   * [PathwayCommons SPARQL endpoint](http://rdf.pathwaycommons.org/sparql/) is another choice, but PathwayCommons currently limits their target [only human](http://www.pathwaycommons.org/archives/PC2/v8/datasources.txt), so I skipped this for now.
   * In many cases, k is not easy to define. I skipped to get this value from DataSource.
