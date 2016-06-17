@@ -1,4 +1,4 @@
-Interested: Seth, Nakao (and some discussion with Kim)
+Interested: Seth, Nakao (and discussion with Kim)
 
 ## The Noctua constellation
 
