@@ -48,7 +48,7 @@ A better way to represent this is:
 ~~~~
 <https://decipher.sanger.ac.uk/syndrome/43>
       a       ncit:C7057 ;
-      sio:SIO_001279 <http://purl.obolibrary.org/obo/HP_0000750_instance> , <http://purl.obolibrary.org/obo/HP_0001249_instance> , <http://purl.obolibrary.org/obo/HP_0000736_instance> .
+      sio:SIO_001279 <http://purl.obolibrary.org/obo/HP_0000750_instance> .
 
 <http://purl.obolibrary.org/obo/HP_0000750_instance>
       a      <http://purl.obolibrary.org/obo/HP_0000750> .
