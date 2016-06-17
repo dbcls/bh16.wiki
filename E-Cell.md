@@ -30,7 +30,7 @@ I could NOT touch Rule-based modeling during hackathon...
   - Multi phosphorylated domains cause a combinatorial explosion for such reactions.
   - Rule-based model indirectly specify such domain, and computationaly generate the combination.
 - RDF datasource may help to create such rule-based model automatically.
-  - Uniprot has domain info like http://www.uniprot.org/uniprot/P16892
+  - Uniprot has domain info and functional info to create such rules, like http://www.uniprot.org/uniprot/P16892
   - And Uniprot RDF has [Binding_Site_Annotation class](http://www.uniprot.org/core/Binding_Site_Annotation), but it is difficult to create **Rule** just from this classification.
   - So still needs the help of language-understanding software like click-chan, or other datasource ([phosphositeplus biopax](http://www.phosphosite.org/staticDownloads.action) might be useful).
 - There is an ontology for describing rule-based model [RBMO](https://github.com/rulebased/rbmo/)
