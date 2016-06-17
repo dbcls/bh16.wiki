@@ -7,4 +7,7 @@
   * propery: http://rdf.ebi.ac.uk/terms/biosd/has-sample-attribute
   * The number of classes for subjects with the property: 3
   * The number of classes for objects with the property: 12445
-
+* Some ideas for the problem:
+  * Give a priority to classes whose instances are many. In the other words, cut small classes.
+    * i
+  * Merge classes 
