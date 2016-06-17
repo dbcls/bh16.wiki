@@ -18,3 +18,6 @@
 * Yummy/UmakaData has API　for providing a list of SPARQL endpoints by narrowing many SPARQL endpoints down using some conditions.
 * SPARQL Builder has a plan to dynamically obtain Yummy SPARQL endpoints using the API.
 * We reconstructed some modules to switch SPARQL endpoints for a dataset.
+
+## Ongoing
+* Adding some SPARQL endpoints by generating SBM.
