@@ -12,4 +12,8 @@ HPO-Japanese will be published with composed by (1) expert localization, (2) dic
   * Dictionary-based localization : ?
   * Automatic translation : evidence used in automatic assertion (ECO:0000501)?
 
+## Todo
+  * Final edition of (1) expert localization, (2) dictionary-based localization, and (3) automatic translation with evidence codes, and beta-version release.
+  * Approval by each medical society in each field in Japan.
+  * Translation of lay term in HPO
  
