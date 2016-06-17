@@ -29,7 +29,7 @@ As part of this solution, we were also able to close a similar ticket for AmiGO 
 The purpose of this project is to allow instances of Noctua to be used without unnecessary confusion by non-GO modelers.
 
 * https://github.com/geneontology/noctua/issues/305 ; Open, but 99%
-  * The code portion of this small project is done, adding an additional "context" that removes a lot of the GO-specific sections;
+  * The code portion of this small project is done, adding an additional "open" context (in addition to "go" and "monarch") that removes a lot of the GO-specific sections
   * Will be further refined on user feedback
   * The default ontologies for this instance are still being decided
 
