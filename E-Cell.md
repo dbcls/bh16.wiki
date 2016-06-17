@@ -37,4 +37,9 @@ I could NOT touch Rule-based modeling during hackathon...
   - But there was no time to annotate my model with this RBMO...
 
 ### Conclusion
-
+- Wrote RDF datasource code for Reactome and Uniprot.
+  - short and simple, free from parsing
+- But pathway RDF is still undeveloped.
+  - Reactome RDF is too old (RDF: ver49, The latest Reactome: ver56)
+  - Reactome does NOT have E.coli pathway
+  - PathwayCommons pathways are limited for human
