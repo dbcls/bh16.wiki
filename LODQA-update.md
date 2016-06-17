@@ -14,3 +14,6 @@ Kim, Nico, Mark, Nuria, Michel
   * connection methods (to be researched)
 * To improve performance
   * running over QALD data sets (half-way around)
+
+# Presentation
+https://drive.google.com/file/d/0B_YNafB7XeOlaHhaRnFJUFJHbGM/view?usp=sharing
