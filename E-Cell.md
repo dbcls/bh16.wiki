@@ -44,5 +44,5 @@ I could NOT touch Rule-based modeling during hackathon...
   - Reactome pathways are limited for some organisms
   - PathwayCommons pathways has rich info but those are limited only for human
   - expect wikipathways RDF, or create pathways in wikidata?
-- Auto create or annotate for Rule-based modeling is difficult for now.
+- Auto creation or annotation for Rule-based modeling is difficult for now.
   - needs more integration or click-chan.
