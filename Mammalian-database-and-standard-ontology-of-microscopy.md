@@ -5,6 +5,7 @@
 
 ## Presentation slides
 * 14 Jun 2016 version 0.1: https://github.com/kumeS/BHK2016/blob/master/OME_RDF_BH2016_02.pdf
+* 17 Jun 2016 version 0.2: https://github.com/kumeS/BHK2016/blob/master/OME_RDF_BH2016-Wrapup.pdf
 
 ## Objectives
 * Development of ontology that describes microscopy (meta)data including scanning electron microscope (SEM) data 
