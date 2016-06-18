@@ -1,0 +1,38 @@
+List of long talks and slides
+
+* Masaru Tomita
+  * Welcome address: Institute for Advanced Biosciences
+* Kazuharu Arakawa
+  * Hacking user interface designs for the effective exploration of biological data
+* Soichi Ogishima
+  * Integrated database “dbTMM”: integration of large-scale data of genomic prospective cohort study in Tohoku Medical Megabank project toward personalized healthcare
+
+Talks by App Contest Winners
+
+* Francesco Strozzi
+  * MetaExplorere: how to mine data from metagenomics experiments
+* Timothy E Putman
+  * A Wikidata Powered Model Organism Database of Microbes
+* Juan M Banda
+  * Drug Safety portal
+
+Talks
+
+* Simon Jump
+  * Facilitating semantic alignment of EBI services
+* Evan Bolton
+  * Progress towards a semantic representation of PubChem
+* Rafael C Jimenez
+  * Impact of schema.org in the semantic web and interoperability of life sciences data
+* Michel Dumontier
+  * Providing Model Organism Linked Data From InterMine
+* Núria Queralt Rosinach
+  * disgenet2r: the DisGeNET R package
+* Eric Deutsch
+  * Public Data Repositories and Standards in Proteomics
+* Hideya Kawaji
+  * Dogma conscious and agnostic sharing of high-throughput data
+* Erik Garrison
+  * Resequencing against a pan-genome
+* Adam Novak
+  * The Graph Positional Burrows-Wheeler Transform
