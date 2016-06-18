@@ -24,7 +24,7 @@ Wrap up reports can be found at [http://tinyurl.com/bh16wrapup](http://tinyurl.c
 
 ## Publication
 
-Draft paper [http://tinyurl.com/bh16paper](http://tinyurl.com/bh16paper)
+BH16 draft paper [http://tinyurl.com/bh16paper](http://tinyurl.com/bh16paper)
 
 ## Comments
 
