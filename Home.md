@@ -16,7 +16,7 @@ BioHackathon 2016 action items (drafted in the Google Docs at [http://tinyurl.co
 
 * [[LightningTalks]]
 
-### Wrap-up
+## Wrap-up
 
 Please summarize your intermediate reports at [http://tinyurl.com/bh16rep](http://tinyurl.com/bh16rep) for June 15.
 
