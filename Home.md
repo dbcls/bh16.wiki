@@ -14,6 +14,7 @@ BioHackathon 2016 action items (drafted in the Google Docs at [http://tinyurl.co
 
 ## Symposium slides
 
+* [[LongTalks]]
 * [[LightningTalks]]
 
 ## Wrap-up
