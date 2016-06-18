@@ -2,9 +2,7 @@ Welcome to the [BioHackathon 2016](http://2016.biohackathon.org/) wiki!
 
 ## Working groups
 
-BioHackathon 2016 action items (drafted in the Google Docs at [http://tinyurl.com/bh16wg](http://tinyurl.com/bh16wg))
-
-Please summarize your intermediate reports at [http://tinyurl.com/bh16rep](http://tinyurl.com/bh16rep) for June 15
+BioHackathon 2016 action items (drafted in the Google Docs at [http://tinyurl.com/bh16wg](http://tinyurl.com/bh16wg)).
 
 * [[RDF/LOD]]
 * [[Ontology]]
@@ -20,11 +18,17 @@ Please summarize your intermediate reports at [http://tinyurl.com/bh16rep](http:
 
 ### Wrap-up
 
-* TBA
+Please summarize your intermediate reports at [http://tinyurl.com/bh16rep](http://tinyurl.com/bh16rep) for June 15.
+
+Wrap up reports can be found at [http://tinyurl.com/bh16wrapup](http://tinyurl.com/bh16wrapup) for June 17.
 
 ## Publication
 
-* TBA
+Draft paper [http://tinyurl.com/bh16paper](http://tinyurl.com/bh16paper)
+
+## Comments
+
+BH16 comments [http://tinyurl.com/bh16comments](http://tinyurl.com/bh16comments)
 
 ## Tweets
 
