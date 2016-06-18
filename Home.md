@@ -10,7 +10,6 @@ BioHackathon 2016 action items (drafted in the Google Docs at [http://tinyurl.co
 * [[Omics]]
 * [[Software]]
 * [[Machine learning, text and data mining]]
-* [[BH15 manuscript]]
 
 ## Symposium slides
 
