@@ -26,7 +26,7 @@ Talks
   * Facilitating semantic alignment of EBI services
 * Evan Bolton
   * Progress towards a semantic representation of PubChem
-* Rafael C Jimenez
+* [Rafael C Jimenez](https://drive.google.com/folderview?id=0Bw_p-HKWUjHoNmxYQ2taSGxROGc&usp=sharing)
   * Impact of schema.org in the semantic web and interoperability of life sciences data
 * Michel Dumontier
   * Providing Model Organism Linked Data From InterMine
