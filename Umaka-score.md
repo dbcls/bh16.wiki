@@ -82,7 +82,7 @@ WHERE {
 
 2.5 Validity
 
-Listing 10: A Query for searching non-URI subjects
+Listing 10: A query for searching non-URI subjects
 
 ```
 SELECT *
@@ -96,7 +96,7 @@ WHERE {
 LIMIT 1
 ```
 
-Listing 11: A Query for searching non-HTTP-URI subjects
+Listing 11: A query for searching non-HTTP-URI subjects
 
 ```
 SELECT *
@@ -110,7 +110,7 @@ WHERE {
 LIMIT 1
 ```
 
-Listing 12: A Query for a Subject
+Listing 12: A query for a subject
 
 ```
 SELECT *
@@ -124,7 +124,7 @@ LIMIT 1
 OFFSET 100
 ```
 
-Listing 13: A Query for a sameAs statement
+Listing 13: A query for a sameAs statement
 
 ```
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
@@ -135,7 +135,7 @@ WHERE {
 LIMIT 1
 ```
 
-Listing 14: A Query for a seeAlso statement
+Listing 14: A query for a seeAlso statement
 
 ```
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -152,7 +152,7 @@ Listing 15: A most simple query
 ASK {}
 ```
 
-Listing 16: A Query for listing graphs
+Listing 16: A query for listing graphs
 
 ```
 SELECT DISTINCT ?g
