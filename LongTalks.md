@@ -29,7 +29,7 @@ Talks
 * [Rafael C Jimenez](https://drive.google.com/folderview?id=0Bw_p-HKWUjHoNmxYQ2taSGxROGc&usp=sharing)
   * Impact of schema.org in the semantic web and interoperability of life sciences data
 * Michel Dumontier
-  * Providing Model Organism Linked Data From InterMine
+  * [Providing Model Organism Linked Data From InterMine](http://www.slideshare.net/micheldumontier/model-organism-linked-data)
 * Núria Queralt Rosinach
   * [disgenet2r: the DisGeNET R package](http://www.slideshare.net/nuriaqueraltrosinach/disgenet2r-the-disgenet-r-package)
 * Eric Deutsch
