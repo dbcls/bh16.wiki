@@ -18,7 +18,7 @@ Talks by App Contest Winners
 * Timothy E Putman
   * A Wikidata Powered Model Organism Database of Microbes
 * Juan M Banda
-  * Drug Safety portal
+  * [Drug Safety portal] (https://www.slideshare.net/secret/gS2kF3dUQjMlgI)
 
 Talks
 
