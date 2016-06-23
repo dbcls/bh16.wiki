@@ -31,7 +31,7 @@ Talks
 * Michel Dumontier
   * Providing Model Organism Linked Data From InterMine
 * Núria Queralt Rosinach
-  * disgenet2r: the DisGeNET R package
+  * [disgenet2r: the DisGeNET R package](http://www.slideshare.net/nuriaqueraltrosinach/disgenet2r-the-disgenet-r-package)
 * Eric Deutsch
   * Public Data Repositories and Standards in Proteomics
 * Hideya Kawaji
