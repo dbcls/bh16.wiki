@@ -33,7 +33,7 @@ Talks
 * Núria Queralt Rosinach
   * [disgenet2r: the DisGeNET R package](http://www.slideshare.net/nuriaqueraltrosinach/disgenet2r-the-disgenet-r-package)
 * Eric Deutsch
-  * Public Data Repositories and Standards in Proteomics
+  * [The HUPO Proteomics Standards Initiativeand ProteomeXchange Consortium](https://dl.dropboxusercontent.com/u/7296137/Deutsch_PSI_Intro_2016-06.ppt)
 * Hideya Kawaji
   * Dogma conscious and agnostic sharing of high-throughput data
 * Erik Garrison
