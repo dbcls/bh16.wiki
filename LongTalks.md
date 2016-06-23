@@ -9,7 +9,7 @@ Introduction and Special Talks
 * Kazuharu Arakawa
   * Hacking user interface designs for the effective exploration of biological data
 * Soichi Ogishima
-  * Integrated database “dbTMM”: integration of large-scale data of genomic prospective cohort study in Tohoku Medical Megabank project toward personalized healthcare
+  * [Integrated database “dbTMM”: integration of large-scale data of genomic prospective cohort study in Tohoku Medical Megabank project toward personalized healthcare](http://www.slideshare.net/ogishima/development-of-tohoku-medical-megabank-integrated-database-dbtmm)
 
 Talks by App Contest Winners
 
