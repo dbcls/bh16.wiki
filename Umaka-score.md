@@ -1,6 +1,34 @@
 
+[umaka-score document](http://yummydata.org/umaka-score.pdf)
 
-2.4 Usefulness
+### 2.2 Freshness
+
+Listing 1: A query for retrieving a number of statements
+
+```
+SELECT COUNTS(*) AS ?c
+WHERE {?s ?p ?o}
+```
+
+Listing 2: A query for the first statement
+
+```
+SELECT *
+WHERE {?s ?p ?o}
+OFFSET 0
+LIMIT 1
+```
+
+Listing 3: A query for the last statement
+
+```
+SELECT *
+WHERE {?s ?p ?o}
+OFFSET ($COUNT - 1)
+LIMIT 1
+```
+
+### 2.4 Usefulness
 
 Listing 4: Obtain graph URIs on a SPARQL endpoint
 
@@ -80,7 +108,7 @@ WHERE {
 }
 ```
 
-2.5 Validity
+### 2.5 Validity
 
 Listing 10: A query for searching non-URI subjects
 
