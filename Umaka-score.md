@@ -27,6 +27,8 @@ WHERE {?s ?p ?o}
 OFFSET ($COUNT - 1)
 LIMIT 1
 ```
+_Note that $COUNT represents the number of total statements retrieved by the Listing 1._
+
 
 ### 2.4 Usefulness
 
