@@ -39,4 +39,4 @@ Talks
 * Erik Garrison
   * Resequencing against a pan-genome
 * Adam Novak
-  * The Graph Positional Burrows-Wheeler Transform
+  * [The Graph Positional Burrows-Wheeler Transform](https://speakerdeck.com/adamnovak/the-graph-positional-burrows-wheeler-transform)
