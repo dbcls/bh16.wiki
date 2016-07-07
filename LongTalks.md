@@ -22,7 +22,7 @@ Talks by App Contest Winners
 
 Talks
 
-* Simon Jump
+* Simon Jupp
   * [Facilitating semantic alignment of EBI services] (http://www.slideshare.net/thesimonjupp/facilitating-semantic-alignmentbiohackathonjupp)
 * Evan Bolton
   * Progress towards a semantic representation of PubChem
