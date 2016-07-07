@@ -16,7 +16,7 @@ Talks by App Contest Winners
 * Francesco Strozzi
   * MetaExplorere: how to mine data from metagenomics experiments
 * Timothy E Putman
-  * A Wikidata Powered Model Organism Database of Microbes
+  * [A Wikidata Powered Model Organism Database of Microbes] (https://figshare.com/articles/A_centralized_model_organism_database_web_application_powered_by_Wikidata/3473783)
 * Juan M Banda
   * [Drug Safety portal] (https://www.slideshare.net/secret/gS2kF3dUQjMlgI)
 
