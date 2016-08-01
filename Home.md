@@ -11,6 +11,10 @@ BioHackathon 2016 action items (drafted in the Google Docs at [http://tinyurl.co
 * [[Software]]
 * [[Machine learning, text and data mining]]
 
+## Symposium videos
+
+* [YouTube](https://www.youtube.com/playlist?list=PL0uaKHgcG00b3sE3A8EfpmnWTYlKAEmN5) by [TogoTV](http://togotv.dbcls.jp/ja/tags.html?tag=BioHackathon)
+
 ## Symposium slides
 
 * [[LongTalks]]
