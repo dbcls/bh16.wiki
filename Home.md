@@ -13,7 +13,7 @@ BioHackathon 2016 action items (drafted in the Google Docs at [http://tinyurl.co
 
 ## Symposium videos
 
-* [YouTube](https://www.youtube.com/playlist?list=PL0uaKHgcG00b3sE3A8EfpmnWTYlKAEmN5) by [TogoTV](http://togotv.dbcls.jp/ja/tags.html?tag=BioHackathon)
+* [YouTube](https://www.youtube.com/playlist?list=PL0uaKHgcG00b3sE3A8EfpmnWTYlKAEmN5) by the [TogoTV](http://togotv.dbcls.jp/ja/?search=biohackathon%202016) video production team.
 
 ## Symposium slides
 
